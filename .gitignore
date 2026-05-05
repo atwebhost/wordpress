@@ -1,0 +1,15 @@
+.env
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+php-server*.log
+tools/
+!tools/.gitkeep
+tools/mysql-data/
+tools/mysql-*.zip
+tools/wordpress-*.zip
+tools/wordpress-tmp/
+wp-config.php
+.DS_Store
+Thumbs.db
